@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Ahmed Bilal 👋
 
-<!--
-**ahmedbilal007/ahmedbilal007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **BS Artificial Intelligence student at COMSATS University Islamabad, Lahore Campus**, interested in building useful software across mobile development, backend engineering, and machine learning.
 
-Here are some ideas to get you started:
+I build cross-platform apps with **Flutter and Dart**, develop APIs with **Python and FastAPI**, and work with **SQL, Firebase, and Supabase**. I'm currently learning and applying AI and machine-learning concepts through projects and coursework.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project
+
+- **[House Price Prediction](https://github.com/ahmedbilal007/House-Price-Prediction)** — a Python machine-learning project using Pandas and scikit-learn to preprocess housing data, train a linear regression model, evaluate its performance, and make predictions.
+
+## Technologies
+
+`Python` · `Dart` · `Flutter` · `FastAPI` · `SQL` · `Firebase` · `Supabase` · `scikit-learn` · `C++` · `Java`
+
+## Connect
+
+- [LinkedIn](https://linkedin.com/in/ahmed-bilal-/)
+- [GitHub](https://github.com/ahmedbilal007)
